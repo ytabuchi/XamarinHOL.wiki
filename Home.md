@@ -1,8 +1,10 @@
 ## Xamarin ハンズオン
 
-### 事前作業手順書
+### 事前作業
 
-[こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinHandsOn_Prepare_JXUG.pdf) をご参照ください。
+事前作業手順書は[こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinHandsOn_Prepare_JXUG.pdf) をご参照ください。
+
+アイコンファイルは[こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinAppIcons.zip)をダウンロードしてください。
 
 ### 貼り付け用コード
 
