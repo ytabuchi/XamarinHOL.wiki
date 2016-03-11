@@ -1,6 +1,3 @@
-
-### 2.19
-
 ```csharp
 using System.Text;
 using System;
@@ -24,7 +21,7 @@ namespace Core
                     if (result != null)
                         newNumber.Append(result);
                 }    
-                // otherwise we've skipped a non-numeric char
+                // 数字以外の文字はスキップします。
             }
             return newNumber.ToString();
         }
