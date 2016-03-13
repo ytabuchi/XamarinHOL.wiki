@@ -4,6 +4,8 @@
 
 事前作業手順書は [こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinHandsOn_Prepare_JXUG.pdf) をご参照ください。
 
+### ハンズオンドキュメント
+
 Mac OS X / Xamarin.iOS でのドキュメントは [こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinHandsOn_iOS.pdf) をご参照ください。
 
 Windows / Xamarin.Android でのドキュメントは [こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinHandsOn_Android.pdf) をご参照ください。
