@@ -3,7 +3,7 @@ string translatedNumber = "";
 TranslateButton.TouchUpInside += (object sender, EventArgs e) => {
   // PhoneTranslator.csを使用してテキストから電話番号に変換します
   translatedNumber = Core.PhonewordTranslator.ToNumber(PhoneNumberText.Text);
-  // TextField以外がタップされたらキーボードをDismissします
+  // TextFieldがタップされたらキーボードを表示します
   PhoneNumberText.ResignFirstResponder ();
 
   if (translatedNumber == "") {
