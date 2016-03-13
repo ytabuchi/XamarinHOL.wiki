@@ -4,28 +4,18 @@
 
 事前作業手順書は [こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinHandsOn_Prepare_JXUG.pdf) をご参照ください。
 
+Mac OS X / Xamarin.iOS でのドキュメントは [こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinHandsOn_iOS.pdf) をご参照ください。
+
+Windows / Xamarin.Android でのドキュメントは [こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinHandsOn_Android.pdf) をご参照ください。
+
 アイコンファイルは [こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinAppIcons.zip) をダウンロードしてください。
+
+新規に追加するファイル名やコントロール名を間違えると予期せぬビルドエラーの元になりますので、上記 PDF ファイル内の文言から適宜コピーしていただくことをお勧めいたします。また、以下にコピペ用のコードスニペットを用意しています。Visual Studio、Xamarin Studio 共に十分に Intellisense が効きますのでご自身でタイプしても良いですが、時間も限られているので必要に応じてスニペットをご利用ください。
+
 
 ### 貼り付け用コード
 
 ハンズオンでコピペする用のコードスニペットです。コードを入力する部分でコピペしてご利用ください。同じファイルに順次追加していくような場合は、同じ Wiki 内にコードスニペットを分割して配置しています。ビルドエラーになったり、分からなくなった場合は、そのファイルのその時の完成系のコードをコピペして使用してください。
-
-#### Xamarin.Android ハンズオン用貼り付けコード
-
-[2章1つ目 PhoneTranslator.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-2_1-(PhoneTranslator.cs))
-
-[2章1つ目 MainActivity.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-2_2-(MainActivity.cs))
-
-[2章1つ目 完成系の MainActivity.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-2_2_all-(MainActivity.cs))
-
-[3章1つ目 String.xml](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-3_1-(String.xml))
-
-[3章2つ目 CallHistoryActivity.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-3_2-(CallHistoryActivity.cs))
-
-[3章3つ目 MainActivity.cs を修正](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-3_3-(MainActivity.cs))
-
-[3章3つ目 完成系の MainActivity.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-3_3_all-(MainActivity.cs))
-
 
 #### Xamarin.iOS ハンズオン用貼り付けコード
 
@@ -40,6 +30,23 @@
 [3章2つ目 ViewController.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.iOS-3_2-(ViewController.cs))
 
 [3章2つ目 完成系の ViewController.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.iOS-3_2_all-(ViewController.cs))
+
+
+#### Xamarin.Android コード＆ファイル名
+
+[2章1つ目 PhoneTranslator.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-2_1-(PhoneTranslator.cs))
+
+[2章1つ目 MainActivity.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-2_2-(MainActivity.cs))
+
+[2章1つ目 完成系の MainActivity.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-2_2_all-(MainActivity.cs))
+
+[3章1つ目 String.xml](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-3_1-(String.xml))
+
+[3章2つ目 CallHistoryActivity.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-3_2-(CallHistoryActivity.cs))
+
+[3章3つ目 MainActivity.cs を修正](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-3_3-(MainActivity.cs))
+
+[3章3つ目 完成系の MainActivity.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-3_3_all-(MainActivity.cs))
 
 #### Xamarin.Forms 用貼り付けコード
 
