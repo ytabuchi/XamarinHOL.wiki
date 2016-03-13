@@ -13,7 +13,7 @@ static readonly List<string> phoneNumbers = new List<string>();
 CallHistory Buttonのコード追加：
 
 ```csharp
-Button callHistoryButton = FindViewById<button> (Resource.Id.CallHistoryButton);
+Button callHistoryButton = FindViewById<Button> (Resource.Id.CallHistoryButton);
 callHistoryButton.Click += (sender, e) =>
 {
     var intent = new Intent(this, typeof(CallHistoryActivity));
