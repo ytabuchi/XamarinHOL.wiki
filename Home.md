@@ -8,13 +8,76 @@
 
 ### 貼り付け用コード
 
-ハンズオンでコピペする用のコードスニペットです。
+ハンズオンでコピペする用のコードスニペットです。コードを入力する部分でコピペしてご利用ください。同じファイルに順次追加していくような場合は、同じ Wiki 内にコードスニペットを分割して配置しています。ビルドエラーになったり、分からなくなった場合は、そのファイルのその時の完成系のコードをコピペして使用してください。
 
 #### Xamarin.Android ハンズオン用貼り付けコード
+
+[2章1つ目 PhoneTranslator.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-2_1-(PhoneTranslator.cs))
+
+[2章1つ目 MainActivity.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-2_2-(MainActivity.cs))
+
+[2章1つ目 完成系の MainActivity.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-2_2_all-(MainActivity.cs))
+
+[3章1つ目 String.xml](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-3_1-(String.xml))
+
+[3章2つ目 CallHistoryActivity.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-3_2-(CallHistoryActivity.cs))
+
+[3章3つ目 MainActivity.cs を修正](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-3_3-(MainActivity.cs))
+
+[3章3つ目 完成系の MainActivity.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-3_3_all-(MainActivity.cs))
 
 
 #### Xamarin.iOS ハンズオン用貼り付けコード
 
-[2.19](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.iOS-2.19)
+[2章1つ目 PhoneTranslator.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.iOS-2_1-(PhoneTranslator.cs))
 
+[2章2つ目 ViewController.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.iOS-2_2-(ViewController.cs))
+
+[2章2つ目 完成系の ViewController.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.iOS-2_2_all-(ViewController.cs))
+
+[3章1つ目 CallHistoryController.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.iOS-3_1-(CallHistoryController.cs))
+
+[3章2つ目 ViewController.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.iOS-3_2-(ViewController.cs))
+
+[3章2つ目 完成系の ViewController.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.iOS-3_2_all-(ViewController.cs))
+
+#### Xamarin.Forms 用貼り付けコード
+
+[4章1つ目 MainPage.xaml](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_1-(MainPage.xaml))
+
+[4章2つ目 MainPage.xaml.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_2-(MainPage.xaml.cs))
+
+[4章3つ目 App.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_3-(App.cs))
+
+[4章4つ目 PhoneTranslator.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_4-(PhoneTranslator.cs))
+
+[4章5つ目 IDialer.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_5-(IDialer.cs))
+
+[4章6つ目 PhoneDialer.cs(iOS用)](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_6_1-(PhoneDialer.cs-(iOS)))
+
+[4章6つ目 PhoneDialer.cs(Android用)](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_6_2-(PhoneDialer.cs-(Android)))
+
+[4章6つ目 PhoneDialer.cs(UWP/Windows Phone用)](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_6_3-(PhoneDialer.cs-(UWP)))
+
+[5章1つ目 CallHistoryPage.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_1-(CallHistoryPage.cs))
+
+[5章2つ目 App.cs 修正](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_2-(App.cs))
+
+[5章2つ目 完成系のApp.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_2_all-(App.cs))
+
+[5章3つ目 MainPage.xaml に追加](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_3-(MainPage.xml-add))
+
+[5章4つ目 MainPage.xaml.cs に追加](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_4-(MainPage.xaml.cs-add))
+
+[5章4つ目 完成系の MainPage.xaml.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_4_all-(MainPage.xaml.cs))
+
+#### Xamarin.Forms 補足
+
+ListView の CustomCell を使用した場合
+
+[C#](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-Additional-1-(CustomCell-with-C%23))
+
+[XAML](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-Additional-2-(CustomCell-with-XAML))
+
+CustomCell を使用したサンプルを [コチラ](https://github.com/ytabuchi/XamarinHOL/tree/master/Phoneword) にアップしています。
 
