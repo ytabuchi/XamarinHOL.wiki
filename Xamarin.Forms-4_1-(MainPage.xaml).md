@@ -16,7 +16,7 @@
                  Spacing="15">
       <Label Text="Enter a Phoneword:" />
       <Entry x:Name="phoneNumberText" Text="1-855-XAMARIN" />
-      <Button x:Name="translateButon" Text="Translate" Clicked="OnTranslate" />
+      <Button x:Name="translateButton" Text="Translate" Clicked="OnTranslate" />
       <Button x:Name="callButton" Text="Call" IsEnabled="false" Clicked="OnCall" />
     </StackLayout>
   </ContentPage.Content>
