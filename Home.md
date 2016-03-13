@@ -19,7 +19,7 @@ Windows / Xamarin.Android でのドキュメントは [こちら](https://github
 
 ハンズオンでコピペする用のコードスニペットです。コードを入力する部分でコピペしてご利用ください。同じファイルに順次追加していくような場合は、同じ Wiki 内にコードスニペットを分割して配置しています。ビルドエラーになったり、分からなくなった場合は、そのファイルのその時の完成系のコードをコピペして使用してください。
 
-#### Xamarin.iOS ハンズオン用貼り付けコード
+#### Xamarin.iOS 用
 
 [2章1つ目 PhoneTranslator.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.iOS-2_1-(PhoneTranslator.cs))
 
@@ -34,7 +34,7 @@ Windows / Xamarin.Android でのドキュメントは [こちら](https://github
 [3章2つ目 完成系の ViewController.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.iOS-3_2_all-(ViewController.cs))
 
 
-#### Xamarin.Android コード＆ファイル名
+#### Xamarin.Android 用
 
 [2章1つ目 PhoneTranslator.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-2_1-(PhoneTranslator.cs))
 
@@ -50,7 +50,7 @@ Windows / Xamarin.Android でのドキュメントは [こちら](https://github
 
 [3章3つ目 完成系の MainActivity.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-3_3_all-(MainActivity.cs))
 
-#### Xamarin.Forms 用貼り付けコード
+#### Xamarin.Forms 用(Xamarin.iOS, Xamarin.Android 共通)
 
 [4章1つ目 MainPage.xaml](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_1-(MainPage.xaml))
 
