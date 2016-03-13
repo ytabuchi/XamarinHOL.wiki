@@ -1,3 +1,5 @@
+TranslateButton の処理を追加：
+
 ```csharp
 string translatedNumber = "";
 TranslateButton.TouchUpInside += (object sender, EventArgs e) => {
@@ -14,5 +16,23 @@ TranslateButton.TouchUpInside += (object sender, EventArgs e) => {
     CallButton.SetTitle ("Call " + translatedNumber, UIControlState.Normal);
     CallButton.Enabled = true;
     }
+};
+```
+
+CallButton の処理を追加：
+
+```csharp
+CallButton.TouchUpInside += (object sender, EventArgs e) => {
+  var url = new NSUrl ("tel:" + translatedNumber);
+    // 標準の電話アプリを呼び出すためにtel:のプリフィックスでURLハンドラーを使用します
+    // できない場合はAlertViewを呼び出します。
+  if (!UIApplication.SharedApplication.OpenUrl (url)) {
+      var av = new UIAlertView ("Not supported",
+                  "Scheme 'tel:' is not supported on this device",
+                  null,
+                  "OK",
+                  null);
+      av.Show ();
+  }
 };
 ```
