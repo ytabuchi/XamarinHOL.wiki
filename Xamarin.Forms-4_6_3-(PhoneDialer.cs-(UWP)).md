@@ -1,4 +1,6 @@
 正しいやり方を調べます…
+参照で
+
 
 ```csharp
 using Windows.ApplicationModel.Calls;
