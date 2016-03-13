@@ -10,10 +10,15 @@ Listインスタンス化：
 static readonly List<string> phoneNumbers = new List<string>();
 ```
 
-CallHistory Buttonのコード追加：
+CallHistory Buttonの取得をコードの上の方に記述
 
 ```csharp
 Button callHistoryButton = FindViewById<Button> (Resource.Id.CallHistoryButton);
+```
+
+CallHistory Buttonのコード追加：
+
+```csharp
 callHistoryButton.Click += (sender, e) =>
 {
     var intent = new Intent(this, typeof(CallHistoryActivity));
@@ -22,7 +27,7 @@ callHistoryButton.Click += (sender, e) =>
 };
 ```
 
-AlertDialogBuild 内の Natural Button コード修正：
+AlertDialog.Builder 内の SetNaturalButton コード修正：
 
 ```csharp
 callDialog.SetNeutralButton("Call", delegate
