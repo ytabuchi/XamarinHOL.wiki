@@ -88,5 +88,5 @@ ListView の CustomCell を使用した場合
 
 [XAML](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-Additional-2-(CustomCell-with-XAML))
 
-CustomCell を使用したサンプルを [コチラ](https://github.com/ytabuchi/XamarinHOL/tree/master/Phoneword) にアップしています。
+CustomCell を使用したサンプルを [コチラ](https://github.com/ytabuchi/XamarinHOL/tree/master/Xamarin.Forms) にアップしています。
 
