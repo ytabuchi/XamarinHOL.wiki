@@ -82,11 +82,17 @@ Windows / Xamarin.Android でのドキュメントは [こちら](https://github
 
 #### Xamarin.Forms 補足
 
-ListView の CustomCell を使用した場合
+##### ListView の CustomCell を使用した場合
 
 [C#](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-Additional-1-(CustomCell-with-C%23))
 
 [XAML](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-Additional-2-(CustomCell-with-XAML))
 
 CustomCell を使用したサンプルを [コチラ](https://github.com/ytabuchi/XamarinHOL/tree/master/Xamarin.Forms) にアップしています。
+
+##### Custom Renderer
+
+[コチラ](https://github.com/ytabuchi/Study/tree/master/XF_CustomRenderer)
+
+UWP の角丸は [平野さんのブログ](http://aile.hatenablog.com/entry/2016/03/27/150207) を参照に作り直します。
 
