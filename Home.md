@@ -1,16 +1,18 @@
 ## Xamarin ハンズオン
 
+[ドキュメント、アイコンを含むレポジトリ](https://github.com/ytabuchi/XamarinHOL/archive/master.zip) をダウンロードしておくことお勧めします。zip 内に、事前作業手順書、ハンズオンドキュメントが含まれています。
+
 ### 事前作業
 
-事前作業手順書は [こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinHandsOn_Prepare_JXUG.pdf) をご参照ください。
+事前作業手順書は ZIP 内のファイルか、[こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinHandsOn_Prepare_JXUG.pdf) をご参照ください。
 
 ### ハンズオンドキュメント
 
-Mac OS X / Xamarin.iOS でのドキュメントは [こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinHandsOn_iOS.pdf) をご参照ください。
+Mac OS X / Xamarin.iOS でのドキュメントは ZIP 内のファイルか、[こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinHandsOn_iOS.pdf) をご参照ください。
 
-Windows / Xamarin.Android でのドキュメントは [こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinHandsOn_Android.pdf) をご参照ください。
+Windows / Xamarin.Android でのドキュメントは ZIP 内のファイルか、[こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinHandsOn_Android.pdf) をご参照ください。
 
-アイコンファイルは [こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinAppIcons.zip) をダウンロードしてください。
+アイコンファイルは ZIP 内のファイルか、[こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinAppIcons.zip) をダウンロードしてください。
 
 新規に追加するファイル名やコントロール名を間違えると予期せぬビルドエラーの元になりますので、上記 PDF ファイル内の文言から適宜コピーしていただくことをお勧めいたします。また、以下にコピペ用のコードスニペットを用意しています。Visual Studio、Xamarin Studio 共に十分に Intellisense が効きますのでご自身でタイプしても良いですが、時間も限られているので必要に応じてスニペットをご利用ください。
 
