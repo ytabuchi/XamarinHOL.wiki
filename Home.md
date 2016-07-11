@@ -4,17 +4,28 @@
 
 ### 事前作業
 
-事前作業手順書は ZIP 内のファイルか、[こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinHandsOn_Prepare_JXUG.pdf) をご参照ください。
+事前作業手順書は ZIP 内のファイル XamarinHandsOn_Prepare_JXUG.pdf か、[こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinHandsOn_Prepare_JXUG.pdf) をご参照ください。
+
+***2016/7/11 現在、Android SDK Build-tools の 24 は対応していないので、インストールしないでください。***
+
+また、Xamarin.Forms では Android アプリに様々なライブラリを使用します。そして、初回ビルド時にそれらをダウンロードします。そのため、Xamarin.Forms の Android アプリのビルドは最初だけかなり時間が掛かりますのでご注意ください。必ず帯域が十分な場所でビルドをしておいてください。
+このビルドの最中にキャンセルしてしまった方は、ライブラリが正しくダウンロードできず、次回以降のビルドがエラーになる可能性があります。ビルドをキャンセルしたことがある方は、
+
+`%LOCALAPPDATA%\Xamarin` 
+
+以下の、`Cache`, `Logs`, `Mono for Android`, `MonoTouch` ***以外*** のフォルダをすべて削除し、更に、Xamarin.Forms の Android プロジェクトの `bin`, `obj` フォルダを削除してから、再度ビルドしてください。
+
+これでほぼ大体の問題はクリアできるはずです。
 
 ### ハンズオンドキュメント
 
-Mac OS X / Xamarin.iOS でのドキュメントは ZIP 内のファイルか、[こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinHandsOn_iOS.pdf) をご参照ください。
+Mac OS X / Xamarin.iOS でのドキュメントは ZIP 内の XamarinHandsOn_iOS.pdf ファイルをご参照ください。
 
-Windows / Xamarin.Android でのドキュメントは ZIP 内のファイルか、[こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinHandsOn_Android.pdf) をご参照ください。
+Windows / Xamarin.Android でのドキュメントは ZIP 内のファイル XamarinHandsOn_Android.pdf をご参照ください。
 
-アイコンファイルは ZIP 内のファイルか、[こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinAppIcons.zip) をダウンロードしてください。
+新規に追加するファイル名やコントロール名を間違えると予期せぬビルドエラーの元になりますので、自信のない方は以下にコピペ用のコードスニペットを用意していますのでご利用ください。
 
-新規に追加するファイル名やコントロール名を間違えると予期せぬビルドエラーの元になりますので、上記 PDF ファイル内の文言から適宜コピーしていただくことをお勧めいたします。また、以下にコピペ用のコードスニペットを用意しています。Visual Studio、Xamarin Studio 共に十分に Intellisense が効きますのでご自身でタイプしても良いですが、時間も限られているので必要に応じてスニペットをご利用ください。
+Visual Studio、Xamarin Studio 共に十分に Intellisense が効きますのでご自身でタイプしても良いですが、タイプするとかなり時間がかかってしまいます。
 
 
 ### 貼り付け用コード
