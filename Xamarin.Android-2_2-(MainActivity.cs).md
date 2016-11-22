@@ -62,13 +62,13 @@ translateButton.Click += (object sender, EventArgs e) =>
 
 CallButton の処理を追加する前に class 変数を追加：
 
-```
+```csharp
 private const int DIALOG_ID_CALL = 1;
 ```
 
 CallButton の処理を追加：
 
-```
+```csharp
 callButton.Click += (object sender, EventArgs e) =>
 {
     // ShowDialogメソッドの引数に設定した定数 DIALOG_ID_CALL を指定します。
@@ -80,7 +80,7 @@ callButton.Click += (object sender, EventArgs e) =>
 
 OnCreate メソッドの後に Dialog の OnCreateDialog を override：
 
-```
+```csharp
 protected override Dialog OnCreateDialog(int id, Bundle args)
 {
     switch (id)
