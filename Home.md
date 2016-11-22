@@ -1,6 +1,6 @@
 ## Xamarin ハンズオン
 
-[ドキュメント、アイコンを含むレポジトリ](https://github.com/ytabuchi/XamarinHOL/archive/master.zip) をダウンロードしておくことお勧めします。zip 内に、事前作業手順書、ハンズオンドキュメントが含まれています。
+[ドキュメント、完成品のソリューションを含むレポジトリ](https://github.com/ytabuchi/XamarinHOL/archive/master.zip) をダウンロードしておくことお勧めします。zip 内に、事前作業手順書、ハンズオンドキュメントが含まれています。
 
 ### 事前作業
 
