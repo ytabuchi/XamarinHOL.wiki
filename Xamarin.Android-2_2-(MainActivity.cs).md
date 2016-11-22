@@ -60,22 +60,58 @@ translateButton.Click += (object sender, EventArgs e) =>
 };
 ```
 
+CallButton の処理を追加する前に class 変数を追加：
+
+```
+private const int DIALOG_ID_CALL = 1;
+```
+
 CallButton の処理を追加：
 
 ```
 callButton.Click += (object sender, EventArgs e) =>
 {
-    // "Call" ボタンがクリックされたら電話番号へのダイヤルを試みます。
-    var callDialog = new AlertDialog.Builder(this);
-    callDialog.SetMessage("Call " + translatedNumber + "?");
-    callDialog.SetNeutralButton("Call", delegate {
-           // 電話への intent を作成します。
-           var callIntent = new Intent(Intent.ActionCall);
-           callIntent.SetData(Android.Net.Uri.Parse("tel:" + translatedNumber));
-           StartActivity(callIntent);
-       });
-    callDialog.SetNegativeButton("Cancel", delegate { });
-    // アラートダイアログを表示し、ユーザーのレスポンスを待ちます。
-    callDialog.Show();
+    // ShowDialogメソッドの引数に設定した定数 DIALOG_ID_CALL を指定します。
+    Bundle args = new Bundle();
+    args.PutString("translatedNumber", translatedNumber);
+    ShowDialog(DIALOG_ID_CALL, args);
 };
+```
+
+OnCreate メソッドの後に Dialog の OnCreateDialog を override：
+
+```
+protected override Dialog OnCreateDialog(int id, Bundle args)
+{
+    switch (id)
+    {
+        case DIALOG_ID_CALL:
+            {
+                Button callHistoryButton = FindViewById<Button>(Resource.Id.CallHistoryButton);
+                string translatedNumber = args.GetString("translatedNumber");
+
+                // "Call" ボタンがクリックされたら電話番号へのダイヤルを試みます。
+                var callDialog = new AlertDialog.Builder(this);
+                callDialog.SetMessage("Call " + translatedNumber + "?");
+                callDialog.SetNeutralButton("Call", delegate
+                {
+                    // 掛けた番号のリストに番号を追加します。
+                    phoneNumbers.Add(translatedNumber);
+                    // Call History ボタンを有効にします。
+                    callHistoryButton.Enabled = true;
+                    // 電話への intent を作成します。
+                    var callIntent = new Intent(Intent.ActionCall);
+                    callIntent.SetData(Android.Net.Uri.Parse("tel:" + translatedNumber));
+                    StartActivity(callIntent);
+                });
+                callDialog.SetNegativeButton("Cancel", delegate { });
+                // アラートダイアログを表示し、ユーザーのレスポンスを待ちます。
+                return callDialog.Create();
+            }
+        default:
+            break;
+    }
+
+    return base.OnCreateDialog(id);
+}
 ```
