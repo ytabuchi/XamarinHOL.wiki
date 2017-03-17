@@ -6,11 +6,9 @@
 
 事前作業手順書は ZIP 内のファイル XamarinHandsOn_Prepare_JXUG.pdf か、[こちら](https://github.com/ytabuchi/XamarinHOL/blob/master/XamarinHandsOn_Prepare_JXUG.pdf) をご参照ください。
 
-ハンズオンに参加する前に、Xamarin.Forms プロジェクトをビルドしておいてください。その際に、Windows で Visual Studio を使用している方は、2016/11/21 現在で最新の Xamarin 4.2.1.162 で用意されている Xamarin.Forms テンプレートで作成できる Android プロジェクトで参照されるライブラリが足りないために実行時にエラーとなります。プロジェクトを作成した後で、Xamarin.Forms を最新にアップデートしてください。詳細は
+ハンズオンに参加する前に、Xamarin.Forms プロジェクトをビルドしておいてください。
 
-[【緊急】【拡散希望】最新の Xamarin 4.2.1.162 で作成できる Xamarin.Forms のテンプレートは不備があります - Xamarin 日本語情報](http://ytabuchi.hatenablog.com/entry/2016/11/21/170000)
-
-をご参照ください。
+Visual Studio 2017 を使用したい方は、[こちらのエントリー](http://ytabuchi.hatenablog.com/entry/visualstudio2017) をご参照ください。
 
 また、Xamarin.Forms では Android アプリに様々なライブラリを使用しており、初回ビルド時にそれらをダウンロードします。そのため、Xamarin.Forms の Android アプリのビルドは最初だけかなり時間が掛かりますのでご注意ください。必ず帯域が十分な場所でビルドをしておいてください。
 このビルドの最中にキャンセルしてしまった方は、ライブラリが正しくダウンロードできず、次回以降のビルドがエラーになる可能性があります。ビルドをキャンセルしたことがある方は、
@@ -27,7 +25,7 @@ Mac OS X / Xamarin.iOS でのドキュメントは ZIP 内の XamarinHandsOn_iOS
 
 Windows / Xamarin.Android でのドキュメントは ZIP 内のファイル XamarinHandsOn_Android.pdf をご参照ください。
 
-新規に追加するファイル名やコントロール名を間違えると予期せぬビルドエラーの元になりますので、自信のない方は以下にコピペ用のコードスニペットを用意していますのでご利用ください。コードスニペットには、名前空間の記述が含まれているため、プロジェクト名をドキュメント以外の名前で作成する方はご注意ください。
+新規に追加するファイル名やコントロール名、を間違えると予期せぬビルドエラーの元になりますので、自信のない方は以下にコピペ用のコードスニペットを用意していますのでご利用ください。コードスニペットには、名前空間の記述が含まれているため、プロジェクト名をドキュメント以外の名前で作成する方はご注意ください。
 
 Visual Studio、Xamarin Studio 共に十分に Intellisense が効きますのでご自身でタイプしても良いですが、タイプするとかなり時間がかかってしまいます。
 
