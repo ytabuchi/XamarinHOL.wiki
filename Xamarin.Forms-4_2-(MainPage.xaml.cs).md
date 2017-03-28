@@ -67,12 +67,12 @@ namespace Phoneword
 		            await DisplayAlert("Permission Denied", "Can not continue, try again.", "OK");
 		        }
 		    }
-		    catch (Exception ex)
+                    catch (Exception ex)
 		    {
 		          System.Diagnostics.Debug.WriteLine(ex.InnerException);
 		    }
                 }
-            }      
+               
         }
     }
 }
