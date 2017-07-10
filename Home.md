@@ -67,33 +67,33 @@ Visual Studio、Xamarin Studio 共に十分に Intellisense が効きますの�
 
 #### Xamarin.Forms 用(Xamarin.iOS, Xamarin.Android 共通)
 
-[4章1つ目 MainPage.xaml](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_1-(MainPage.xaml))
+[4章 PhoneTranslator.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_4-(PhoneTranslator.cs))
 
-[4章2つ目 MainPage.xaml.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_2-(MainPage.xaml.cs))
+[4章 MainPage.xaml](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_1-(MainPage.xaml))
 
-[4章3つ目 App.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_3-(App.cs))
+[4章 MainPage.xaml.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_2-(MainPage.xaml.cs))
 
-[4章4つ目 PhoneTranslator.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_4-(PhoneTranslator.cs))
+[4章 IDialer.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_5-(IDialer.cs))
 
-[4章5つ目 IDialer.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_5-(IDialer.cs))
+[4章 PhoneDialer.cs(iOS用)](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_6_1-(PhoneDialer.cs-(iOS)))
 
-[4章6つ目 PhoneDialer.cs(iOS用)](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_6_1-(PhoneDialer.cs-(iOS)))
+[4章 PhoneDialer.cs(Android用)](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_6_2-(PhoneDialer.cs-(Android)))
 
-[4章6つ目 PhoneDialer.cs(Android用)](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_6_2-(PhoneDialer.cs-(Android)))
+[4章 PhoneDialer.cs(Android用)](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_6_2-(PhoneDialer.cs-(Android)))
 
-[4章6つ目 PhoneDialer.cs(UWP/Windows Phone用)](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_6_3-(PhoneDialer.cs-(UWP)))
+[4章 PhoneDialer.cs(UWP/Windows Phone用)](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_6_3-(PhoneDialer.cs-(UWP)))
 
-[5章1つ目 CallHistoryPage.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_1-(CallHistoryPage.cs))
+[5章 CallHistoryPage.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_1-(CallHistoryPage.cs))
 
-[5章2つ目 App.cs 修正](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_2-(App.cs))
+[5章 App.cs 修正](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_2-(App.cs))
 
-[5章2つ目 完成系のApp.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_2_all-(App.cs))
+[5章 完成系のApp.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_2_all-(App.cs))
 
-[5章3つ目 MainPage.xaml に追加](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_3-(MainPage.xml-add))
+[5章 MainPage.xaml に追加](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_3-(MainPage.xml-add))
 
-[5章4つ目 MainPage.xaml.cs に追加](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_4-(MainPage.xaml.cs-add))
+[5章 MainPage.xaml.cs に追加](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_4-(MainPage.xaml.cs-add))
 
-[5章4つ目 完成系の MainPage.xaml.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_4_all-(MainPage.xaml.cs))
+[5章 完成系の MainPage.xaml.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_4_all-(MainPage.xaml.cs))
 
 #### Xamarin.Forms 補足
 
