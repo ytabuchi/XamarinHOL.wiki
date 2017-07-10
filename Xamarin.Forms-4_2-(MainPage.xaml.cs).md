@@ -4,7 +4,7 @@ using Plugin.Permissions.Abstractions;
 using System;
 using Xamarin.Forms;
 
-namespace Phoneword
+namespace XF_Phoneword
 {
     public partial class MainPage : ContentPage
     {
