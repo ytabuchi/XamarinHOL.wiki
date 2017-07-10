@@ -1,24 +1,26 @@
 ```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
-             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="Phoneword.MainPage">
-  <ContentPage.Padding>
-    <OnPlatform x:TypeArguments="Thickness"
-                iOS="20, 40, 20, 20"
-                Android="20, 20, 20, 20"
-                WinPhone="20, 20, 20, 20" />
-  </ContentPage.Padding>
-  <ContentPage.Content>
-    <StackLayout VerticalOptions="FillAndExpand"
-                 HorizontalOptions="FillAndExpand"
-                 Orientation="Vertical"
-                 Spacing="15">
-      <Label Text="Enter a Phoneword:" />
-      <Entry x:Name="phoneNumberText" Text="1-855-XAMARIN" />
-      <Button x:Name="translateButton" Text="Translate" Clicked="OnTranslate" />
-      <Button x:Name="callButton" Text="Call" IsEnabled="false" Clicked="OnCall" />
-    </StackLayout>
-  </ContentPage.Content>
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage x:Class="Phoneword.MainPage"
+             xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+    <ContentPage.Padding>
+        <OnPlatform x:TypeArguments="Thickness"
+                    Android="10"
+                    WinPhone="10"
+                    iOS="10, 30, 10, 10" />
+    </ContentPage.Padding>
+    <ContentPage.Content>
+        <StackLayout Spacing="15" VerticalOptions="FillAndExpand">
+            <Label Text="Enter a Phoneword:" />
+            <Entry x:Name="phoneNumberText" Text="1-855-XAMARIN" />
+            <Button x:Name="translateButton"
+                    Clicked="OnTranslate"
+                    Text="Translate" />
+            <Button x:Name="callButton"
+                    Clicked="OnCall"
+                    IsEnabled="false"
+                    Text="Call" />
+        </StackLayout>
+    </ContentPage.Content>
 </ContentPage>
 ```
