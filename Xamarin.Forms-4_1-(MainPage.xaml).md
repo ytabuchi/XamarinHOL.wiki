@@ -1,6 +1,6 @@
 ```xml
 <?xml version="1.0" encoding="UTF-8" ?>
-<ContentPage x:Class="Phoneword.MainPage"
+<ContentPage x:Class="XF_Phoneword.MainPage"
              xmlns="http://xamarin.com/schemas/2014/forms"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
     <ContentPage.Padding>
