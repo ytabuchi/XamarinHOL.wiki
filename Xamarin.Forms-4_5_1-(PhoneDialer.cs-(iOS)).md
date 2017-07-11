@@ -1,12 +1,12 @@
 ```csharp
 using Foundation;
-using Phoneword.iOS;
+using XF_Phoneword.iOS;
 using UIKit;
 using Xamarin.Forms;
 
 [assembly: Dependency(typeof(PhoneDialer))]
 
-namespace Phoneword.iOS
+namespace XF_Phoneword.iOS
 {
     public class PhoneDialer : IDialer
     {
