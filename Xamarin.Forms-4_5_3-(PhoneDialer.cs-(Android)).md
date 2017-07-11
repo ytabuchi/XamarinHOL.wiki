@@ -1,7 +1,7 @@
 ```csharp
 using Android.Content;
 using Android.Telephony;
-using Phoneword.Droid;
+using XF_Phoneword.Android;
 using System.Linq;
 using Xamarin.Forms;
 
@@ -9,7 +9,7 @@ using Uri = Android.Net.Uri;
 
 [assembly: Dependency(typeof(PhoneDialer))]
 
-namespace Phoneword.Droid
+namespace XF_Phoneword.Droid
 {
     public class PhoneDialer : IDialer
     {
