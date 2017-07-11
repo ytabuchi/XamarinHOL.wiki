@@ -2,7 +2,7 @@
 using System;
 using Xamarin.Forms;
 
-namespace Phoneword
+namespace XF_Phoneword
 {
     public class CallHistoryPage : ContentPage
     {
