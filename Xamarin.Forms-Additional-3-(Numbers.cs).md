@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 using Xamarin.Forms;
 
-namespace Phoneword
+namespace XF_Phoneword
 {
     public class Numbers
     {
