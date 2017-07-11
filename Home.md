@@ -1,6 +1,6 @@
 ## Xamarin ハンズオン
 
-[ドキュメント、完成品のソリューションを含むレポジトリ](https://github.com/ytabuchi/XamarinHOL/archive/master.zip) をダウンロードしておくことお勧めします。zip 内に、事前作業手順書、ハンズオンドキュメントが含まれています。
+[ドキュメント、完成品のソリューションを含むレポジトリ（約10MB）](https://github.com/ytabuchi/XamarinHOL/archive/master.zip) をダウンロードしておくことお勧めします。zip 内に、事前作業手順書、ハンズオンドキュメント、完成形のプロジェクトが含まれています。
 
 ### 事前作業
 
@@ -26,33 +26,28 @@ Mac: `~/.local/share/Xamarin`
 
 ### ハンズオンドキュメント
 
-Mac OS X / Xamarin.iOS でのドキュメントは ZIP 内の XamarinHandsOn_iOS.pdf ファイルをご参照ください。
+ZIP 内の XamarinHandsOn_Phoneword.pdf ファイルをご参照ください。
 
-Windows / Xamarin.Android でのドキュメントは ZIP 内のファイル XamarinHandsOn_Android.pdf をご参照ください。
+新規に追加するファイル名やコントロール名を間違えると予期せぬビルドエラーの元になりますので、まずは動かしてみたいという方はコピペ用のコードスニペットをご利用ください。コードスニペットには名前空間の記述が含まれているため、プロジェクト名をドキュメント以外の名前で作成する方は適宜変更してご利用ください。
 
-新規に追加するファイル名やコントロール名、を間違えると予期せぬビルドエラーの元になりますので、自信のない方は以下にコピペ用のコードスニペットを用意していますのでご利用ください。コードスニペットには、名前空間の記述が含まれているため、プロジェクト名をドキュメント以外の名前で作成する方はご注意ください。
+すべてをタイプするとかなり時間が掛かります。
 
-Intellisense が効きますのでご自身でタイプしても良いですが、タイプするとかなり時間がかかってしまいます。
+### コピペ用のコードスニペット
 
-
-### 貼り付け用コード
-
-ハンズオンでコピペする用のコードスニペットです。コードを入力する部分でコピペしてご利用ください。同じファイルに順次追加していくような場合は、同じ Wiki 内にコードスニペットを分割して配置しています。ビルドエラーになったり、分からなくなった場合は、そのファイルのその時の完成系のコードをコピペして使用してください。
+ハンズオンでコピペする用のコードスニペットです。コードを入力する部分でコピペしてご利用ください。ビルドエラーになったり、分からなくなった場合は、そのファイルのその時の完成形のコードをコピペして使用してください。
 
 #### [Xamarin.iOS 用](https://github.com/ytabuchi/XamarinHOL/wiki/1_-Xamarin.iOS)
-
 
 #### [Xamarin.Android 用](https://github.com/ytabuchi/XamarinHOL/wiki/2_Xamarin.Android)
 
 #### [Xamarin.Forms 用](https://github.com/ytabuchi/XamarinHOL/wiki/3_Xamarin.Forms)
 
-#### Xamarin.Forms 補足
+##### Xamarin.Forms宿題
 
-##### ListView の CustomCell を使用した場合
+`ListView` で `CustomCell` を使用する場合
 
 [C#](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-Additional-1-(CustomCell-with-C%23))
 
 [XAML](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-Additional-2-(CustomCell-with-XAML))
 
-CustomCell を使用したサンプルを [コチラ](https://github.com/ytabuchi/XamarinHOL/tree/master/Xamarin.Forms) にアップしています。
-
+以上です。ステキな Xamarin ライフを！
