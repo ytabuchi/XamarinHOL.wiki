@@ -1,4 +1,4 @@
-### PhoneTranslator.cs
+### PhoneTranslator.cs (iOS をやっていれば作成済み）
 
 ```csharp
 using System;
@@ -92,9 +92,9 @@ namespace Phoneword.Droid
 
 ```csharp
 // ロードされたレイアウトから UI コントロールを取得します。
-EditText phoneNumberText = FindViewById<EditText>(Resource.Id.PhoneNumberText);
-Button translateButton = FindViewById<Button>(Resource.Id.TranslateButton);
-Button callButton = FindViewById<Button>(Resource.Id.CallButton);
+var phoneNumberText = FindViewById<EditText>(Resource.Id.PhoneNumberText);
+var translateButton = FindViewById<Button>(Resource.Id.TranslateButton);
+var callButton = FindViewById<Button>(Resource.Id.CallButton);
 ```
 
 TranslateButtonの処理を追加：
@@ -149,7 +149,10 @@ protected override Dialog OnCreateDialog(int id, Bundle args)
                 // "Call" ボタンがクリックされたら電話番号へのダイヤルを試みます。
                 var callDialog = new AlertDialog.Builder(this);
                 callDialog.SetMessage("Call?");
-                callDialog.SetNeutralButton("Call", delegate { CallIntent(); });
+                callDialog.SetNeutralButton("Call", delegate
+                {
+                    CallIntent();
+                });
                 callDialog.SetNegativeButton("Cancel", delegate { });
                 // アラートダイアログを表示し、ユーザーのレスポンスを待ちます。
                 return callDialog.Create();
