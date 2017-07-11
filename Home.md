@@ -51,19 +51,7 @@ Visual Studio、Xamarin Studio 共に十分に Intellisense が効きますの�
 
 #### Xamarin.Android 用
 
-[2章1つ目 PhoneTranslator.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-2_1-(PhoneTranslator.cs))
-
-[2章1つ目 MainActivity.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-2_2-(MainActivity.cs))
-
-[2章1つ目 完成系の MainActivity.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-2_2_all-(MainActivity.cs))
-
-[3章1つ目 String.xml](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-3_1-(String.xml))
-
-[3章2つ目 CallHistoryActivity.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-3_2-(CallHistoryActivity.cs))
-
-[3章3つ目 MainActivity.cs を修正](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-3_3-(MainActivity.cs))
-
-[3章3つ目 完成系の MainActivity.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Android-3_3_all-(MainActivity.cs))
+https://github.com/ytabuchi/XamarinHOL/wiki/2_Xamarin.Android
 
 #### Xamarin.Forms 用(Xamarin.iOS, Xamarin.Android 共通)
 
