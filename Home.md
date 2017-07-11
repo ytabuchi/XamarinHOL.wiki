@@ -39,37 +39,7 @@ Visual Studio、Xamarin Studio 共に十分に Intellisense が効きますの�
 
 #### [Xamarin.Android 用](https://github.com/ytabuchi/XamarinHOL/wiki/2_Xamarin.Android)
 
-
-
-#### Xamarin.Forms 用(Xamarin.iOS, Xamarin.Android 共通)
-
-[4章 PhoneTranslator.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_4-(PhoneTranslator.cs))
-
-[4章 MainPage.xaml](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_1-(MainPage.xaml))
-
-[4章 MainPage.xaml.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_2-(MainPage.xaml.cs))
-
-[4章 IDialer.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_5-(IDialer.cs))
-
-[4章 PhoneDialer.cs(iOS用)](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_6_1-(PhoneDialer.cs-(iOS)))
-
-[4章 PhoneDialer.cs(Android用)](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_6_2-(PhoneDialer.cs-(Android)))
-
-[4章 PhoneDialer.cs(Android用)](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_6_2-(PhoneDialer.cs-(Android)))
-
-[4章 PhoneDialer.cs(UWP/Windows Phone用)](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-4_6_3-(PhoneDialer.cs-(UWP)))
-
-[5章 CallHistoryPage.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_1-(CallHistoryPage.cs))
-
-[5章 App.cs 修正](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_2-(App.cs))
-
-[5章 完成系のApp.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_2_all-(App.cs))
-
-[5章 MainPage.xaml に追加](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_3-(MainPage.xml-add))
-
-[5章 MainPage.xaml.cs に追加](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_4-(MainPage.xaml.cs-add))
-
-[5章 完成系の MainPage.xaml.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-5_4_all-(MainPage.xaml.cs))
+#### [Xamarin.Forms 用](https://github.com/ytabuchi/XamarinHOL/wiki/3_Xamarin.Forms)
 
 #### Xamarin.Forms 補足
 
@@ -80,10 +50,4 @@ Visual Studio、Xamarin Studio 共に十分に Intellisense が効きますの�
 [XAML](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.Forms-Additional-2-(CustomCell-with-XAML))
 
 CustomCell を使用したサンプルを [コチラ](https://github.com/ytabuchi/XamarinHOL/tree/master/Xamarin.Forms) にアップしています。
-
-##### Custom Renderer
-
-[コチラ](https://github.com/ytabuchi/Study/tree/master/XF_CustomRenderer)
-
-UWP の角丸は [平野さんのブログ](http://aile.hatenablog.com/entry/2016/03/27/150207) を参照に作り直します。
 
