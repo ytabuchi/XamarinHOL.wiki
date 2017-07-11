@@ -1,11 +1,11 @@
 ```csharp
 using Windows.ApplicationModel.Calls;
-using Phoneword.UWP;
+using XF_Phoneword.UWP;
 using Xamarin.Forms;
 
 [assembly: Dependency(typeof(PhoneDialer))]
 
-namespace Phoneword.UWP
+namespace XF_Phoneword.UWP
 {
     public class PhoneDialer : IDialer
     {
