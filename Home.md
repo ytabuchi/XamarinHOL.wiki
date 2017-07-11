@@ -34,24 +34,12 @@ Visual Studio、Xamarin Studio 共に十分に Intellisense が効きますの�
 
 ハンズオンでコピペする用のコードスニペットです。コードを入力する部分でコピペしてご利用ください。同じファイルに順次追加していくような場合は、同じ Wiki 内にコードスニペットを分割して配置しています。ビルドエラーになったり、分からなくなった場合は、そのファイルのその時の完成系のコードをコピペして使用してください。
 
-#### Xamarin.iOS 用
-
-[2章1つ目 PhoneTranslator.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.iOS-2_1-(PhoneTranslator.cs))
-
-[2章2つ目 ViewController.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.iOS-2_2-(ViewController.cs))
-
-[2章2つ目 完成系の ViewController.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.iOS-2_2_all-(ViewController.cs))
-
-[3章1つ目 CallHistoryController.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.iOS-3_1-(CallHistoryController.cs))
-
-[3章2つ目 ViewController.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.iOS-3_2-(ViewController.cs))
-
-[3章2つ目 完成系の ViewController.cs](https://github.com/ytabuchi/XamarinHOL/wiki/Xamarin.iOS-3_2_all-(ViewController.cs))
+#### [Xamarin.iOS 用](https://github.com/ytabuchi/XamarinHOL/wiki/1_-Xamarin.iOS)
 
 
-#### Xamarin.Android 用
+#### [Xamarin.Android 用](https://github.com/ytabuchi/XamarinHOL/wiki/2_Xamarin.Android)
 
-https://github.com/ytabuchi/XamarinHOL/wiki/2_Xamarin.Android
+
 
 #### Xamarin.Forms 用(Xamarin.iOS, Xamarin.Android 共通)
 
