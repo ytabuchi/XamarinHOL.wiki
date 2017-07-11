@@ -11,8 +11,6 @@ namespace XF_Phoneword
             Title = "Recent Call";
             Content = new StackLayout
             {
-                VerticalOptions = LayoutOptions.FillAndExpand,
-                Orientation = StackOrientation.Vertical,
                 Children =
                 {
                     new ListView
