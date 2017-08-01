@@ -59,7 +59,7 @@ namespace Core
 
 ### ViewController.cs
 
-```csharp
+
 TranslateButton の処理を追加：
 
 ```csharp
