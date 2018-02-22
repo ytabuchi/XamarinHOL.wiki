@@ -223,7 +223,7 @@ public override void OnRequestPermissionsResult(int requestCode, string[] permis
 ```csharp
 using Android.Content;
 using Android.Telephony;
-using XF_Phoneword.Android;
+using XF_Phoneword.Droid;
 using System.Linq;
 using Xamarin.Forms;
 
