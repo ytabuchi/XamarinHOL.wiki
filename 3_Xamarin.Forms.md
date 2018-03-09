@@ -527,9 +527,12 @@ namespace XF_Phoneword
                     System.Diagnostics.Debug.WriteLine(ex.InnerException);
                 }
             }
+        }
 
+        async void OnCallHistory(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new CallHistoryPage());
         }
     }
 }
 ```
-
