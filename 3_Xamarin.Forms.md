@@ -232,7 +232,7 @@ namespace XF_Phoneword.Droid
     {
         public bool Dial(string number)
         {
-            var context = Forms.Context;
+            var context = Android.App.Application.Context;
             if (context == null)
                 return false;
 
