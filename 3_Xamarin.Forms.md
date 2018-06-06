@@ -184,34 +184,27 @@ namespace XF_Phoneword
 ```
 
 
-### PhoneDialer.cs (iOS)
 
-```csharp
-using Foundation;
-using XF_Phoneword.iOS;
-using UIKit;
-using Xamarin.Forms;
-
-[assembly: Dependency(typeof(PhoneDialer))]
-
-namespace XF_Phoneword.iOS
-{
-    public class PhoneDialer : IDialer
-    {
-        public bool Dial(string number)
-        {
-            return UIApplication.SharedApplication.OpenUrl (
-                new NSUrl ("tel:" + number));
-        }
-    }
-}
-```
 
 
 ### MainActivity.cs (Android)
 
+using追加
+
 ```csharp
-Plugin.CurrentActivity.CrossCurrentActivity.Current.Activity = this;
+using Plugin.Permissions;
+```
+
+OnCreate内
+
+```csharp
+global::Xamarin.Forms.Forms.Init(this, bundle);
+Plugin.CurrentActivity.CrossCurrentActivity.Current.Init(this, bundle);
+LoadApplication(new App());
+```
+
+
+```csharp
 public override void OnRequestPermissionsResult(int requestCode, string[] permissions, [GeneratedEnum] Android.Content.PM.Permission[] grantResults)
 {
     base.OnRequestPermissionsResult(requestCode, permissions, grantResults);
@@ -271,6 +264,30 @@ namespace XF_Phoneword.Droid
     }
 }
 ```
+
+### PhoneDialer.cs (iOS)
+
+```csharp
+using Foundation;
+using XF_Phoneword.iOS;
+using UIKit;
+using Xamarin.Forms;
+
+[assembly: Dependency(typeof(PhoneDialer))]
+
+namespace XF_Phoneword.iOS
+{
+    public class PhoneDialer : IDialer
+    {
+        public bool Dial(string number)
+        {
+            return UIApplication.SharedApplication.OpenUrl (
+                new NSUrl ("tel:" + number));
+        }
+    }
+}
+```
+
 
 
 ### PhoneDialer.cs (UWP)
