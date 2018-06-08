@@ -108,16 +108,14 @@ CallButton.TouchUpInside += (object sender, EventArgs e) =>
 ### ViewController.cs (現在の完成形）
 
 ```csharp
+using Foundation;
 using System;
 using UIKit;
-using Foundation;
 
 namespace Phoneword.iOS
 {
     public partial class ViewController : UIViewController
     {
-        string translatedNumber = "";
-
         public ViewController(IntPtr handle) : base(handle)
         {
         }
@@ -126,11 +124,12 @@ namespace Phoneword.iOS
         {
             base.ViewDidLoad();
 
+            string translatedNumber = "";
             TranslateButton.TouchUpInside += (object sender, EventArgs e) =>
             {
                 // PhoneTranslator.csを使用してテキストから電話番号に変換します
                 translatedNumber = Core.PhonewordTranslator.ToNumber(PhoneNumberText.Text);
-                // TextField以外がタップされたらキーボードをDismissします
+                // TextFieldがタップされたらキーボードをDismissします
                 PhoneNumberText.ResignFirstResponder();
 
                 if (translatedNumber == "")
@@ -147,16 +146,16 @@ namespace Phoneword.iOS
 
             CallButton.TouchUpInside += (object sender, EventArgs e) =>
             {
-                // 標準の電話アプリを呼び出すためにtel:のプリフィックスでURLハンドラーを使用します
                 var url = new NSUrl("tel:" + translatedNumber);
+                // 標準の電話アプリを呼び出すためにtel:のプリフィックスでURLハンドラーを使用します
                 // できない場合はAlertViewを呼び出します。
                 if (!UIApplication.SharedApplication.OpenUrl(url))
                 {
-                    var av = new UIAlertView("Not Supported",
-                                 "Scheme 'tel' is not supported on this device",
-                                 null,
-                                 "OK",
-                                 null);
+                    var av = new UIAlertView("Not supported",
+                      "Scheme 'tel:' is not supported on this device",
+                      null,
+                      "OK",
+                      null);
                     av.Show();
                 }
             };
@@ -165,52 +164,51 @@ namespace Phoneword.iOS
         public override void DidReceiveMemoryWarning()
         {
             base.DidReceiveMemoryWarning();
-            // Release any cached data, images, etc that aren't in use.
+            // Release any cached data, images, etc that aren't in use.		
         }
     }
 }
 ```
 
+
 ### CallHistoryController.cs
 
 ```csharp
 using System;
-using System.Collections.Generic;
 using Foundation;
 using UIKit;
+using System.Collections.Generic;
 
 namespace Phoneword.iOS
 {
     public partial class CallHistoryController : UITableViewController
     {
         public List<string> PhoneNumbers { get; set; }
-        static NSString callHistoryCellId = new NSString("CallHistoryCell");
-
-        public CallHistoryController(IntPtr handle) : base(handle)
+        static NSString callHistoryCellId = new NSString ("CallHistoryCell");
+        public CallHistoryController (IntPtr handle) : base (handle)
         {
-            TableView.RegisterClassForCellReuse(typeof(UITableViewCell), callHistoryCellId);
-            TableView.Source = new CallHistoryDataSource(this);
-            PhoneNumbers = new List<string>();
+            TableView.RegisterClassForCellReuse (typeof(UITableViewCell), callHistoryCellId);
+            TableView.Source = new CallHistoryDataSource (this);
+            PhoneNumbers = new List<string> ();
         }
-
         class CallHistoryDataSource : UITableViewSource
         {
             CallHistoryController controller;
-            public CallHistoryDataSource(CallHistoryController controller)
+            public CallHistoryDataSource (CallHistoryController controller)
             {
                 this.controller = controller;
             }
             // テーブルの各セクションの行数を返します
-            public override nint RowsInSection(UITableView tableView, nint section)
+            public override nint RowsInSection (UITableView tableView, nint section)
             {
                 return controller.PhoneNumbers.Count;
             }
             // NSIndexPathのRowプロパティで指定された行のテーブルセルを返します
             // このメソッドは、表の各行を挿入するために複数回呼び出されます
             // このメソッドは自動的に画面外にスクロールしたCellを使用または必要に応じて新しいものを作成します
-            public override UITableViewCell GetCell(UITableView tableView, NSIndexPath indexPath)
+            public override UITableViewCell GetCell (UITableView tableView, NSIndexPath indexPath)
             {
-                var cell = tableView.DequeueReusableCell(CallHistoryController.callHistoryCellId);
+                var cell = tableView.DequeueReusableCell (CallHistoryController.callHistoryCellId);
                 int row = indexPath.Row;
                 cell.TextLabel.Text = controller.PhoneNumbers[row];
                 return cell;
@@ -241,7 +239,6 @@ public List<string> PhoneNumbers { get; set; }
 ```csharp
 // Call History画面用に電話番号のListを初期化します
 PhoneNumbers = new List<string>();
-
 ```
 
 CallButton編集
@@ -280,11 +277,10 @@ public override void PrepareForSegue(UIStoryboardSegue segue, NSObject sender)
 ### ViewController.cs（完成形）
 
 ```csharp
-using System;
-using System.Collections.Generic;
-
 using Foundation;
+using System;
 using UIKit;
+using System.Collections.Generic;
 
 namespace Phoneword.iOS
 {
@@ -303,7 +299,6 @@ namespace Phoneword.iOS
         public override void ViewDidLoad()
         {
             base.ViewDidLoad();
-            // Perform any additional setup after loading the view, typically from a nib.
 
             TranslateButton.TouchUpInside += (object sender, EventArgs e) =>
             {
@@ -358,7 +353,7 @@ namespace Phoneword.iOS
         public override void DidReceiveMemoryWarning()
         {
             base.DidReceiveMemoryWarning();
-            // Release any cached data, images, etc that aren't in use.
+            // Release any cached data, images, etc that aren't in use.		
         }
     }
 }
