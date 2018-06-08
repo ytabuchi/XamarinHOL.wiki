@@ -149,7 +149,7 @@ protected override Dialog OnCreateDialog(int id, Bundle args)
                 // "Call" ボタンがクリックされたら電話番号へのダイヤルを試みます。
                 var callDialog = new AlertDialog.Builder(this);
                 callDialog.SetMessage("Call?");
-                callDialog.SetNeutralButton("Call", delegate
+                callDialog.SetPositiveButton("Call", delegate
                 {
                     CallIntent();
                 });
@@ -241,7 +241,10 @@ namespace Phoneword.Droid
                         // "Call" ボタンがクリックされたら電話番号へのダイヤルを試みます。
                         var callDialog = new AlertDialog.Builder(this);
                         callDialog.SetMessage("Call?");
-                        callDialog.SetNeutralButton("Call", delegate { CallIntent(); });
+                        callDialog.SetPositiveButton("Call", delegate
+                        {
+                            CallIntent();
+                        });
                         callDialog.SetNegativeButton("Cancel", delegate { });
                         // アラートダイアログを表示し、ユーザーのレスポンスを待ちます。
                         return callDialog.Create();
@@ -333,7 +336,7 @@ callHistoryButton.Click += (sender, e) =>
 AlertDialog.Builder 内の SetNaturalButton コード修正：
 
 ```csharp
-callDialog.SetNeutralButton("Call", delegate
+callDialog.SetPositiveButton("Call", delegate
 {
     // 掛けた番号のリストに番号を追加します。
     phoneNumbers.Add(translatedNumber);
