@@ -94,7 +94,7 @@ Main の画面がデザイナーで変更できない場合は以下をソース
 
 ### MainActivity.cs
 
-最初はこれで上書き
+最初はこの状態にします。
 
 ```csharp
 using System;
@@ -135,6 +135,7 @@ var callButton = FindViewById<Button>(Resource.Id.CallButton);
 TranslateButtonの処理を追加：
 
 ```csharp
+string translatedNumber = "";
 // "Call" を Disable にします
 callButton.Enabled = false;
 // 番号を変換するコードを追加します。
