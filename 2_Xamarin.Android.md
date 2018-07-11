@@ -56,6 +56,44 @@ namespace Core
 }
 ```
 
+### Main.axml
+
+Main の画面がデザイナーで変更できない場合は以下をソースにコピペ
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" 
+              android:orientation="vertical" 
+              android:layout_width="match_parent" 
+              android:layout_height="match_parent">
+  <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enter a phoneword" />
+
+  <EditText
+      android:id="@+id/PhoneNumberText"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="1-855-Xamarin" />
+
+  <Button
+      android:id="@+id/TranslateButton"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="Translate" />
+
+  <Button
+      android:id="@+id/CallButton"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="Call" />
+  
+</LinearLayout>
+```
+
+
 
 ### MainActivity.cs
 
