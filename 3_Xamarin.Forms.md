@@ -185,9 +185,16 @@ namespace XF_Phoneword
 
 
 
-
+## Android プロジェクトでの作業
 
 ### MainActivity.cs (Android)
+
+using 追加
+
+```csharp
+using Plugin.Permissions;
+```
+
 
 OnCreate内
 
