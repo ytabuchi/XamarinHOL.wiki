@@ -152,7 +152,9 @@ namespace XF_Phoneword
                     {
                         var dialer = DependencyService.Get<IDialer>();
                         if (dialer != null)
+                        {
                             dialer.Dial(translatedNumber);
+                        }
                     }
                     else if (status != PermissionStatus.Unknown)
                     {
@@ -189,7 +191,7 @@ namespace XF_Phoneword
 
 ## Android プロジェクトでの作業
 
-### MainActivity.cs (Android)
+### MainActivity.cs
 
 using 追加
 
@@ -198,7 +200,7 @@ using Plugin.Permissions;
 ```
 
 
-OnCreate内
+OnCreate 内
 
 ```csharp
 global::Xamarin.Forms.Forms.Init(this, bundle);
@@ -267,6 +269,9 @@ namespace XF_Phoneword.Droid
     }
 }
 ```
+
+
+## iOS プロジェクトでの作業
 
 ### PhoneDialer.cs (iOS)
 
