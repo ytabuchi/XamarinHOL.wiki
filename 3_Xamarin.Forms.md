@@ -189,12 +189,6 @@ namespace XF_Phoneword
 
 ### MainActivity.cs (Android)
 
-using追加
-
-```csharp
-using Plugin.Permissions;
-```
-
 OnCreate内
 
 ```csharp
@@ -207,8 +201,8 @@ LoadApplication(new App());
 ```csharp
 public override void OnRequestPermissionsResult(int requestCode, string[] permissions, [GeneratedEnum] Android.Content.PM.Permission[] grantResults)
 {
-    base.OnRequestPermissionsResult(requestCode, permissions, grantResults);
     PermissionsImplementation.Current.OnRequestPermissionsResult(requestCode, permissions, grantResults);
+    base.OnRequestPermissionsResult(requestCode, permissions, grantResults);
 }
 ```
 
