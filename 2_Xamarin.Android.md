@@ -135,7 +135,6 @@ var callButton = FindViewById<Button>(Resource.Id.CallButton);
 TranslateButtonの処理を追加：
 
 ```csharp
-string translatedNumber = "";
 // "Call" を Disable にします
 callButton.Enabled = false;
 // 番号を変換するコードを追加します。
